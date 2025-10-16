@@ -1,0 +1,156 @@
+import { i18n
+} from '@osd/i18n';
+
+i18n.translate('snapshotManagement.title',
+{ defaultMessage: 'Snapshot Management'
+});
+i18n.translate('snapshotManagement.description',
+{ defaultMessage: 'Manage snapshot repositories, policies, and snapshot tasks.'
+});
+
+i18n.translate('snapshotManagement.repositories',
+{ defaultMessage: 'Snapshot Repositories'
+});
+i18n.translate('snapshotManagement.repository.name',
+{ defaultMessage: 'Repository Name'
+});
+i18n.translate('snapshotManagement.repository.type',
+{ defaultMessage: 'Repository Type'
+});
+i18n.translate('snapshotManagement.repository.location',
+{ defaultMessage: 'Repository Location'
+});
+i18n.translate('snapshotManagement.repository.create',
+{ defaultMessage: 'Create Repository'
+});
+i18n.translate('snapshotManagement.repository.edit',
+{ defaultMessage: 'Edit Repository'
+});
+i18n.translate('snapshotManagement.repository.delete',
+{ defaultMessage: 'Delete Repository'
+});
+i18n.translate('snapshotManagement.repository.deleteConfirm',
+{ defaultMessage: 'Are you sure you want to delete repository {name
+  }?'
+});
+
+i18n.translate('snapshotManagement.snapshots',
+{ defaultMessage: 'Snapshots'
+});
+i18n.translate('snapshotManagement.snapshot.name',
+{ defaultMessage: 'Snapshot Name'
+});
+i18n.translate('snapshotManagement.snapshot.state',
+{ defaultMessage: 'Snapshot State'
+});
+i18n.translate('snapshotManagement.snapshot.startTime',
+{ defaultMessage: 'Start Time'
+});
+i18n.translate('snapshotManagement.snapshot.endTime',
+{ defaultMessage: 'End Time'
+});
+i18n.translate('snapshotManagement.snapshot.indices',
+{ defaultMessage: 'Indices'
+});
+i18n.translate('snapshotManagement.snapshot.totalShards',
+{ defaultMessage: 'Total Shards'
+});
+i18n.translate('snapshotManagement.snapshot.successfulShards',
+{ defaultMessage: 'Successful Shards'
+});
+i18n.translate('snapshotManagement.snapshot.failedShards',
+{ defaultMessage: 'Failed Shards'
+});
+i18n.translate('snapshotManagement.snapshot.create',
+{ defaultMessage: 'Create Snapshot'
+});
+i18n.translate('snapshotManagement.snapshot.restore',
+{ defaultMessage: 'Restore Snapshot'
+});
+i18n.translate('snapshotManagement.snapshot.delete',
+{ defaultMessage: 'Delete Snapshot'
+});
+i18n.translate('snapshotManagement.snapshot.deleteConfirm',
+{ defaultMessage: 'Are you sure you want to delete snapshot {name
+  }?'
+});
+
+i18n.translate('snapshotManagement.policies',
+{ defaultMessage: 'Snapshot Policies'
+});
+i18n.translate('snapshotManagement.policy.name',
+{ defaultMessage: 'Policy Name'
+});
+i18n.translate('snapshotManagement.policy.schedule',
+{ defaultMessage: 'Schedule'
+});
+i18n.translate('snapshotManagement.policy.repository',
+{ defaultMessage: 'Target Repository'
+});
+i18n.translate('snapshotManagement.policy.snapshotName',
+{ defaultMessage: 'Snapshot Name Template'
+});
+i18n.translate('snapshotManagement.policy.indices',
+{ defaultMessage: 'Indices'
+});
+i18n.translate('snapshotManagement.policy.config',
+{ defaultMessage: 'Policy Configuration'
+});
+i18n.translate('snapshotManagement.policy.create',
+{ defaultMessage: 'Create Policy'
+});
+i18n.translate('snapshotManagement.policy.edit',
+{ defaultMessage: 'Edit Policy'
+});
+i18n.translate('snapshotManagement.policy.delete',
+{ defaultMessage: 'Delete Policy'
+});
+i18n.translate('snapshotManagement.policy.deleteConfirm',
+{ defaultMessage: 'Are you sure you want to delete policy {name
+  }?'
+});
+i18n.translate('snapshotManagement.policy.enabled',
+{ defaultMessage: 'Enabled'
+});
+i18n.translate('snapshotManagement.policy.disabled',
+{ defaultMessage: 'Disabled'
+});
+
+i18n.translate('snapshotManagement.actions',
+{ defaultMessage: 'Actions'
+});
+i18n.translate('snapshotManagement.status.success',
+{ defaultMessage: 'Success'
+});
+i18n.translate('snapshotManagement.status.failed',
+{ defaultMessage: 'Failed'
+});
+i18n.translate('snapshotManagement.status.inProgress',
+{ defaultMessage: 'In Progress'
+});
+
+i18n.translate('snapshotManagement.noData',
+{ defaultMessage: 'No Data'
+});
+i18n.translate('snapshotManagement.refresh',
+{ defaultMessage: 'Refresh'
+});
+i18n.translate('snapshotManagement.close',
+{ defaultMessage: 'Close'
+});
+i18n.translate('snapshotManagement.save',
+{ defaultMessage: 'Save'
+});
+i18n.translate('snapshotManagement.cancel',
+{ defaultMessage: 'Cancel'
+});
+i18n.translate('snapshotManagement.loading',
+{ defaultMessage: 'Loading...'
+});
+
+i18n.translate('snapshotManagement.error.loadFailed',
+{ defaultMessage: 'Failed to load, please try again.'
+});
+i18n.translate('snapshotManagement.error.saveFailed',
+{ defaultMessage: 'Failed to save, please check the configuration.'
+});
